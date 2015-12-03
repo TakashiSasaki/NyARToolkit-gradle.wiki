@@ -1,1 +1,1 @@
-Welcome to the NyARToolkit-gradle wiki!
+NyARToolkitをAndroidで便利に使わせていただいています。本家からクローンしたものをAndroid Studio 1.5でGradleを使ってビルドしようとするとうまくいかなかったので、ビルドできるように修正したものをgradle-readyブランチとして置いておきます。もしかしたら僕のインポートの仕方が間違っているのかもしれませんが。
